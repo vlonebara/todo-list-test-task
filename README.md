@@ -2,6 +2,10 @@
 
 Приложение для задач на Vue 3, TypeScript, Vite и Tailwind CSS. Тёмный интерфейс оформлен в стиле GitHub и работает на компьютере и телефоне.
 
+## Демо
+
+https://vlonebara-todo-test-task.netlify.app
+
 ## Запуск
 
 ```bash
